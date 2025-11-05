@@ -226,6 +226,8 @@ type Config = {
    * for too long, which can lengthen queue times for other users.
    * - Defaults to 0, which means no limit beyond Anthropic's stated maximums.
    */
+  maxContextTokensGoogleAI: number;
+  /** For GoogleAI, the maximum number of sampled tokens a user can request. */
   maxContextTokensAnthropic: number;
   /** For OpenAI, the maximum number of sampled tokens a user can request. */
   maxOutputTokensOpenAI: number;
