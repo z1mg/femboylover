@@ -558,6 +558,7 @@ export const config: Config = {
     "MAX_CONTEXT_TOKENS_ANTHROPIC",
     32768
   ),
+  maxContextTokensGoogleAI: getEnvWithDefault("MAX_CONTEXT_TOKENS_GOOGLE_AI", 32768),
   maxOutputTokensOpenAI: getEnvWithDefault(
     ["MAX_OUTPUT_TOKENS_OPENAI", "MAX_OUTPUT_TOKENS"],
     1024
